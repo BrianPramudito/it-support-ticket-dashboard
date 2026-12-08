@@ -1,0 +1,22 @@
+
+Ticket_ID,Tanggal,Nama_Pelapor,Perangkat,Kategori,Deskripsi,Prioritas,Status,Teknisi,Waktu_Penyelesaian_Jam
+TCK001,2026-01-05,Andi,Laptop,Hardware,Laptop tidak bisa menyala,Tinggi,Completed,Budi,3
+TCK002,2026-01-08,Sinta,Printer,Hardware,Printer tidak bisa mencetak,Sedang,Pending,Andi,0
+TCK003,2026-01-12,Rizky,Komputer,Software,Aplikasi sering mengalami error,Sedang,Completed,Budi,2
+TCK004,2026-02-03,Dewi,Jaringan,Network,Internet tidak dapat terhubung,Tinggi,Process,Citra,0
+TCK005,2026-02-07,Bambang,Laptop,Software,Windows mengalami error,Sedang,Completed,Andi,4
+TCK006,2026-02-15,Putri,Printer,Hardware,Kertas printer sering macet,Rendah,Completed,Budi,1
+TCK007,2026-03-02,Agus,Komputer,Hardware,Komputer berjalan lambat,Sedang,Process,Citra,0
+TCK008,2026-03-10,Rina,Jaringan,Network,Koneksi WiFi terputus,Tinggi,Completed,Andi,2
+TCK009,2026-03-18,Fajar,Laptop,Hardware,Keyboard laptop tidak berfungsi,Sedang,Pending,Budi,0
+TCK010,2026-04-04,Maya,Komputer,Software,Sistem operasi gagal diperbarui,Sedang,Completed,Citra,3
+TCK011,2026-04-11,Doni,Printer,Hardware,Tinta printer tidak keluar,Rendah,Completed,Andi,2
+TCK012,2026-04-20,Nadia,Jaringan,Network,Jaringan kantor lambat,Tinggi,Process,Budi,0
+TCK013,2026-05-06,Ilham,Laptop,Software,Aplikasi tidak dapat dibuka,Sedang,Completed,Citra,2
+TCK014,2026-05-14,Lia,Komputer,Hardware,Monitor tidak menampilkan gambar,Tinggi,Pending,Andi,0
+TCK015,2026-05-22,Reza,Printer,Hardware,Printer tidak terdeteksi komputer,Sedang,Completed,Budi,1
+TCK016,2026-06-03,Fitri,Jaringan,Network,Koneksi LAN bermasalah,Tinggi,Completed,Citra,3
+TCK017,2026-06-12,Arif,Laptop,Hardware,Baterai laptop tidak mengisi,Sedang,Process,Andi,0
+TCK018,2026-06-19,Nina,Komputer,Software,Komputer mengalami blue screen,Tinggi,Completed,Budi,4
+TCK019,2026-07-02,Dimas,Printer,Hardware,Hasil cetak bergaris,Rendah,Pending,Citra,0
+TCK020,2026-07-15,Elsa,Jaringan,Network,Tidak bisa mengakses server,Tinggi,Completed,Andi,2
